@@ -344,7 +344,7 @@
                 "open_issues": 4,
                 "owner": "sfzhang15",
                 "repo": "FaceBoxes",
-                "stars": 596,
+                "stars": 595,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:52:18.924Z"
@@ -427,7 +427,7 @@
                 "open_issues": 868,
                 "owner": "PaddlePaddle",
                 "repo": "models",
-                "stars": 6933,
+                "stars": 6932,
                 "topics": [
                   "computer-vision",
                   "cv",
@@ -600,7 +600,7 @@
                 "open_issues": 98,
                 "owner": "ondyari",
                 "repo": "FaceForensics",
-                "stars": 2808,
+                "stars": 2807,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:52:18.924Z"
@@ -634,7 +634,7 @@
                 "open_issues": 553,
                 "owner": "davidsandberg",
                 "repo": "facenet",
-                "stars": 14367,
+                "stars": 14366,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -832,7 +832,7 @@
                 "open_issues": 1278,
                 "owner": "deepinsight",
                 "repo": "insightface",
-                "stars": 30321,
+                "stars": 30323,
                 "topics": [
                   "age-estimation",
                   "arcface",
@@ -949,7 +949,7 @@
                 "open_issues": 1278,
                 "owner": "deepinsight",
                 "repo": "insightface",
-                "stars": 30321,
+                "stars": 30323,
                 "topics": [
                   "age-estimation",
                   "arcface",
@@ -994,7 +994,7 @@
                 "open_issues": 7,
                 "owner": "AaronJackson",
                 "repo": "vrn",
-                "stars": 4522,
+                "stars": 4521,
                 "topics": [
                   "3d",
                   "computer-vision",
@@ -1138,7 +1138,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:40:38.927Z",
+    "last_updated": "2026-11-29T03:39:17.352Z",
     "original_repository_info": {
       "archived": false,
       "description": "papers about Face Detection; Face Alignment; Face Recognition && Face Identification && Face Verification && Face Representation; Face Reconstruction; Face Tracking; Face Super-Resolution && Face Deblurring; Face Generation && Face Synthesis; Face Transfer; Face Anti-Spoofing; Face Retrieval;",
@@ -1150,7 +1150,7 @@
       "open_issues": 11,
       "owner": "ChanChiChoi",
       "repo": "awesome-Face_Recognition",
-      "stars": 4769,
+      "stars": 4768,
       "topics": [
         "face-alignment",
         "face-detection",
