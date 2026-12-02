@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "polarisZhao",
             "repo": "awesome-face",
-            "stars": 916,
+            "stars": 918,
             "topics": [
               "dataset",
               "face",
@@ -302,7 +302,7 @@
                 "open_issues": 331,
                 "owner": "facebookresearch",
                 "repo": "Detectron",
-                "stars": 26330,
+                "stars": 26327,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:52:18.924Z"
@@ -424,7 +424,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-01-15T17:54:36Z",
-                "open_issues": 868,
+                "open_issues": 867,
                 "owner": "PaddlePaddle",
                 "repo": "models",
                 "stars": 6932,
@@ -459,7 +459,7 @@
                 "open_issues": 29,
                 "owner": "Rock-100",
                 "repo": "FaceKit",
-                "stars": 1079,
+                "stars": 1080,
                 "topics": [
                   "face-detection"
                 ]
@@ -600,7 +600,7 @@
                 "open_issues": 98,
                 "owner": "ondyari",
                 "repo": "FaceForensics",
-                "stars": 2806,
+                "stars": 2807,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:52:18.924Z"
@@ -634,7 +634,7 @@
                 "open_issues": 553,
                 "owner": "davidsandberg",
                 "repo": "facenet",
-                "stars": 14368,
+                "stars": 14369,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -829,10 +829,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-10-19T07:54:01Z",
-                "open_issues": 1278,
+                "open_issues": 1279,
                 "owner": "deepinsight",
                 "repo": "insightface",
-                "stars": 30346,
+                "stars": 30349,
                 "topics": [
                   "age-estimation",
                   "arcface",
@@ -946,10 +946,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-10-19T07:54:01Z",
-                "open_issues": 1278,
+                "open_issues": 1279,
                 "owner": "deepinsight",
                 "repo": "insightface",
-                "stars": 30346,
+                "stars": 30349,
                 "topics": [
                   "age-estimation",
                   "arcface",
@@ -994,7 +994,7 @@
                 "open_issues": 7,
                 "owner": "AaronJackson",
                 "repo": "vrn",
-                "stars": 4521,
+                "stars": 4522,
                 "topics": [
                   "3d",
                   "computer-vision",
@@ -1138,7 +1138,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:40:39.281Z",
+    "last_updated": "2026-12-02T18:07:22.548Z",
     "original_repository_info": {
       "archived": false,
       "description": "papers about Face Detection; Face Alignment; Face Recognition && Face Identification && Face Verification && Face Representation; Face Reconstruction; Face Tracking; Face Super-Resolution && Face Deblurring; Face Generation && Face Synthesis; Face Transfer; Face Anti-Spoofing; Face Retrieval;",
