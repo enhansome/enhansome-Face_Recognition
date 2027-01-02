@@ -21,7 +21,7 @@ this collecting the papers (mainly from arxiv.org) about bellow themes:
 
 also, some papers and links collected from:
 
-* \[1] [polarisZhao/awesome-face](https://github.com/polarisZhao/awesome-face) ⭐ 918 | 🐛 3 | 📅 2019-08-27
+* \[1] [polarisZhao/awesome-face](https://github.com/polarisZhao/awesome-face) ⭐ 916 | 🐛 3 | 📅 2019-08-27
 * \[3] [ShownX/FacePaperCollection](https://github.com/ShownX/FacePaperCollection) ⭐ 238 | 🐛 0 | 📅 2019-02-11
 * \[2] [L706077/DNN-Face-Recognition-Papers](https://github.com/L706077/DNN-Face-Recognition-Papers) ⭐ 213 | 🐛 1 | 📅 2018-12-08
 * \[5] [shaoxiaohu/CVPR2016](https://github.com/shaoxiaohu/CVPR2016) ⭐ 52 | 🐛 0 | 📅 2016-06-21
@@ -94,8 +94,8 @@ also, some papers and links collected from:
 
 ### 2016
 
-* 【MTCNN】Kaipeng Zhang, Zhanpeng Zhang, Zhifeng Li, Yu Qiao .[Joint Face Detection and Alignment using Multi-task Cascaded  Convolutional Networks](https://arxiv.org/pdf/1604.02878) .\[J] arXiv preprint arXiv:1604.02878.<br>\[code;[kpzhang93/MTCNN\_face\_detection\_alignment](https://github.com/kpzhang93/MTCNN_face_detection_alignment) ⭐ 2,859 | 🐛 48 | 🌐 MATLAB | 📅 2022-10-11]
-* 【HR】Peiyun Hu, Deva Ramanan .[Finding Tiny Faces](https://arxiv.org/pdf/1612.04402) .\[J] arXiv preprint arXiv:1612.04402.<br>\[code: [peiyunh/tiny](https://github.com/peiyunh/tiny) ⭐ 1,145 | 🐛 5 | 🌐 MATLAB | 📅 2020-03-21]
+* 【MTCNN】Kaipeng Zhang, Zhanpeng Zhang, Zhifeng Li, Yu Qiao .[Joint Face Detection and Alignment using Multi-task Cascaded  Convolutional Networks](https://arxiv.org/pdf/1604.02878) .\[J] arXiv preprint arXiv:1604.02878.<br>\[code;[kpzhang93/MTCNN\_face\_detection\_alignment](https://github.com/kpzhang93/MTCNN_face_detection_alignment) ⭐ 2,862 | 🐛 48 | 🌐 MATLAB | 📅 2022-10-11]
+* 【HR】Peiyun Hu, Deva Ramanan .[Finding Tiny Faces](https://arxiv.org/pdf/1612.04402) .\[J] arXiv preprint arXiv:1612.04402.<br>\[code: [peiyunh/tiny](https://github.com/peiyunh/tiny) ⭐ 1,143 | 🐛 5 | 🌐 MATLAB | 📅 2020-03-21]
 * Qin H, Yan J, Li X, et al. [Joint training of cascaded cnn for face detection](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Qin_Joint_Training_of_CVPR_2016_paper.pdf)\[C]//Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 2016: 3456-3465.
 * Michael J. Wilber, Vitaly Shmatikov, Serge Belongie .[Can we still avoid automatic face detection?](https://arxiv.org/pdf/1602.04504) .\[J] arXiv preprint arXiv:1602.04504.
 * Sayantan Sarkar, Vishal M. Patel, Rama Chellappa .[Deep Feature-based Face Detection on Mobile Devices](https://arxiv.org/pdf/1602.04868) .\[J] arXiv preprint arXiv:1602.04868.
@@ -119,7 +119,7 @@ also, some papers and links collected from:
 ### 2017
 
 * 【Focal loss】Lin T Y, Goyal P, Girshick R, et al. [Focal loss for dense object detection](https://arxiv.org/abs/1708.02002)\[J]. IEEE transactions on pattern analysis and machine intelligence, 2018.<br>\[code:[facebookresearch/Detectron](https://github.com/facebookresearch/Detectron) ⚠️ Archived]
-* 【SSH】Mahyar Najibi, Pouya Samangouei, Rama Chellappa, Larry Davis .[SSH: Single Stage Headless Face Detector](https://arxiv.org/pdf/1708.03979) .\[J] arXiv preprint arXiv:1708.03979.<br>\[code:[mahyarnajibi/SSH](https://github.com/mahyarnajibi/SSH) ⭐ 845 | 🐛 37 | 🌐 Python | 📅 2021-08-22]
+* 【SSH】Mahyar Najibi, Pouya Samangouei, Rama Chellappa, Larry Davis .[SSH: Single Stage Headless Face Detector](https://arxiv.org/pdf/1708.03979) .\[J] arXiv preprint arXiv:1708.03979.<br>\[code:[mahyarnajibi/SSH](https://github.com/mahyarnajibi/SSH) ⭐ 846 | 🐛 37 | 🌐 Python | 📅 2021-08-22]
 * 【FaceBoxes】Shifeng Zhang, Xiangyu Zhu, Zhen Lei, Hailin Shi, Xiaobo Wang, Stan Z. Li .[FaceBoxes: A CPU Real-time Face Detector with High Accuracy](https://arxiv.org/pdf/1708.05234) .\[J] arXiv preprint arXiv:1708.05234.<br>\[code:[sfzhang15/FaceBoxes](https://github.com/sfzhang15/FaceBoxes) ⭐ 595 | 🐛 4 | 🌐 C++ | 📅 2019-04-16;[zeusees/FaceBoxes](https://github.com/zeusees/FaceBoxes)]
 * 【S^3FD】Shifeng Zhang, Xiangyu Zhu, Zhen Lei, Hailin Shi, Xiaobo Wang, Stan Z. Li .[S^3FD: Single Shot Scale-invariant Face Detector](https://arxiv.org/pdf/1708.05237) .\[J] arXiv preprint arXiv:1708.05237.<br>\[code:[sfzhang15/SFD](https://github.com/sfzhang15/SFD) ⭐ 523 | 🐛 2 | 🌐 Matlab | 📅 2018-10-17]
 * Nataniel Ruiz, James M. Rehg .[Dockerface: an Easy to Install and Use Faster R-CNN Face Detector in a  Docker Container](https://arxiv.org/pdf/1708.04370) .\[J] arXiv preprint arXiv:1708.04370.<br>\[code:[natanielruiz/dockerface](https://github.com/natanielruiz/dockerface) ⭐ 191 | 🐛 4 | 🌐 Dockerfile | 📅 2020-06-20]
@@ -150,9 +150,9 @@ also, some papers and links collected from:
 
 ### 2018
 
-* 【PyramidBox】Xu Tang, Daniel K. Du, Zeqiang He, Jingtuo Liu .[PyramidBox: A Context-assisted Single Shot Face Detector](https://arxiv.org/pdf/1803.07737) .\[J] arXiv preprint arXiv:1803.07737.<br>\[code:[PaddlePaddle/face\_detection](https://github.com/PaddlePaddle/models/tree/develop/fluid/face_detection) ⭐ 6,932 | 🐛 867 | 🌐 Python | 📅 2025-01-15]
+* 【PyramidBox】Xu Tang, Daniel K. Du, Zeqiang He, Jingtuo Liu .[PyramidBox: A Context-assisted Single Shot Face Detector](https://arxiv.org/pdf/1803.07737) .\[J] arXiv preprint arXiv:1803.07737.<br>\[code:[PaddlePaddle/face\_detection](https://github.com/PaddlePaddle/models/tree/develop/fluid/face_detection) ⭐ 6,923 | 🐛 867 | 🌐 Python | 📅 2025-01-15]
 * Xuepeng Shi, Shiguang Shan, Meina Kan, Shuzhe Wu, Xilin Chen .[Real-Time Rotation-Invariant Face Detection with Progressive Calibration  Networks](https://arxiv.org/pdf/1804.06039) .\[J] arXiv preprint arXiv:1804.06039.<br>\[code:[Jack-CV/FaceKit](https://github.com/Jack-CV/FaceKit) ⭐ 1,080 | 🐛 29 | 🌐 C++ | 📅 2023-05-11]
-* Saurav Jha, Nikhil Agarwal, Suneeta Agarwal .[Towards Improved Cartoon Face Detection and Recognition Systems](https://arxiv.org/pdf/1804.01753) .\[J] arXiv preprint arXiv:1804.01753.<br>\[code url in paper:[nagadomi/animeface-2009](https://github.com/nagadomi/animeface-2009) ⭐ 326 | 🐛 5 | 🌐 C | 📅 2018-07-25; [kaggle/facial-keypoints-detection](https://www.kaggle.com/c/facial-keypoints-detection)]
+* Saurav Jha, Nikhil Agarwal, Suneeta Agarwal .[Towards Improved Cartoon Face Detection and Recognition Systems](https://arxiv.org/pdf/1804.01753) .\[J] arXiv preprint arXiv:1804.01753.<br>\[code url in paper:[nagadomi/animeface-2009](https://github.com/nagadomi/animeface-2009) ⭐ 324 | 🐛 5 | 🌐 C | 📅 2018-07-25; [kaggle/facial-keypoints-detection](https://www.kaggle.com/c/facial-keypoints-detection)]
 * Peng Zhou, Xintong Han, Vlad I. Morariu, Larry S. Davis .[Two-Stream Neural Networks for Tampered Face Detection](https://arxiv.org/pdf/1803.11276) .\[J] arXiv preprint arXiv:1803.11276.<br>\[code url in paper:[MKLab-ITI/image-forensics](https://github.com/MKLab-ITI/image-forensics) ⭐ 241 | 🐛 0 | 🌐 Java | 📅 2019-06-26; [MarekKowalski/FaceSwap](https://github.com/MarekKowalski/FaceSwap/) ⭐ 757 | 🐛 31 | 🌐 Python | 📅 2023-04-23]
 * Zhishuai Zhang, Wei Shen, Siyuan Qiao, Yan Wang, Bo Wang, Alan Yuille .[Robust Face Detection via Learning Small Faces on Hard Images](https://arxiv.org/pdf/1811.11662) .\[J] arXiv preprint arXiv:1811.11662.<br>\[code:[bairdzhang/smallhardface](https://github.com/bairdzhang/smallhardface) ⭐ 139 | 🐛 0 | 🌐 C++ | 📅 2020-08-04]
 * Pouya Samangouei, Mahyar Najibi, Larry Davis, Rama Chellappa.[Face-MagNet: Magnifying Feature Maps to Detect Small Faces](https://arxiv.org/pdf/1803.05258) .\[J] arXiv preprint arXiv:1803.05258.<br>\[code:[po0ya/face-magnet](https://github.com/po0ya/face-magnet) ⭐ 30 | 🐛 4 | 🌐 Python | 📅 2018-07-18]
@@ -199,7 +199,7 @@ also, some papers and links collected from:
 
 ### 2019
 
-* 【Dataset】Andreas Rössler, Davide Cozzolino, Luisa Verdoliva, Christian Riess, Justus Thies, Matthias Nießner .[FaceForensics++: Learning to Detect Manipulated Facial Images](https://arxiv.org/pdf/1901.08971) .\[J] arXiv preprint arXiv:1901.08971.<br>\[data:[ondyari/FaceForensics](https://github.com/ondyari/FaceForensics) ⭐ 2,807 | 🐛 98 | 🌐 Python | 📅 2022-12-08]
+* 【Dataset】Andreas Rössler, Davide Cozzolino, Luisa Verdoliva, Christian Riess, Justus Thies, Matthias Nießner .[FaceForensics++: Learning to Detect Manipulated Facial Images](https://arxiv.org/pdf/1901.08971) .\[J] arXiv preprint arXiv:1901.08971.<br>\[data:[ondyari/FaceForensics](https://github.com/ondyari/FaceForensics) ⭐ 2,810 | 🐛 98 | 🌐 Python | 📅 2022-12-08]
 * Vishal Kaushal, Rishabh Iyer, Khoshrav Doctor, Anurag Sahoo, Pratik Dubal, Suraj Kothawade, Rohan Mahadev, Kunal Dargan, Ganesh Ramakrishnan .[Demystifying Multi-Faceted Video Summarization: Tradeoff Between Diversity,Representation, Coverage and Importance](https://arxiv.org/pdf/1901.01153) .\[J] arXiv preprint arXiv:1901.01153.
 * Yundong Zhang, Xiang Xu, Xiaotao Liu .[Robust and High Performance Face Detector](https://arxiv.org/pdf/1901.02350) .\[J] arXiv preprint arXiv:1901.02350.
 * Shridhar Ravikumar .[Lightweight Markerless Monocular Face Capture with 3D Spatial Priors](https://arxiv.org/pdf/1901.05355) .\[J] arXiv preprint arXiv:1901.05355.
@@ -644,7 +644,7 @@ also, some papers and links collected from:
 
 ### 2015
 
-* 【FaceNet】【Triplet Loss】Florian Schroff, Dmitry Kalenichenko, James Philbin .[FaceNet: A Unified Embedding for Face Recognition and Clustering](https://arxiv.org/pdf/1503.03832) .\[J] arXiv preprint arXiv:1503.03832.<br> \[code: [davidsandberg/facenet](https://github.com/davidsandberg/facenet) ⭐ 14,369 | 🐛 553 | 🌐 Python | 📅 2023-07-24]
+* 【FaceNet】【Triplet Loss】Florian Schroff, Dmitry Kalenichenko, James Philbin .[FaceNet: A Unified Embedding for Face Recognition and Clustering](https://arxiv.org/pdf/1503.03832) .\[J] arXiv preprint arXiv:1503.03832.<br> \[code: [davidsandberg/facenet](https://github.com/davidsandberg/facenet) ⭐ 14,360 | 🐛 553 | 🌐 Python | 📅 2023-07-24]
 * 【WebFace】Wu X, He R, Sun Z. [A lightened cnn for deep face representation](https://pdfs.semanticscholar.org/d4e6/69d5d35fa0ca9f8d9a193c82d4153f5ffc4e.pdf)\[C]//2015 IEEE Conference on IEEE Computer Vision and Pattern Recognition (CVPR). 2015, 4: 5.
 * 【VGGFace】Parkhi O M, Vedaldi A, Zisserman A. [Deep face recognition](https://www.robots.ox.ac.uk/~vgg/publications/2015/Parkhi15/parkhi15.pdf)\[C]//BMVC. 2015, 1(3): 6.
 * Gholamreza Anbarjafari .[Face recognition using color local binary pattern from mutually  independent color channels](https://arxiv.org/pdf/1501.00105) .\[J] arXiv preprint arXiv:1501.00105.
@@ -693,7 +693,7 @@ also, some papers and links collected from:
 
 ### 2016
 
-* 【Center Face】【Center loss】Wen Y, Zhang K, Li Z, et al. [A discriminative feature learning approach for deep face recognition](http://ydwen.github.io/papers/WenECCV16.pdf)\[C]//European Conference on Computer Vision. Springer, Cham, 2016: 499-515.<br> \[code:[ydwen/caffe-face](https://github.com/ydwen/caffe-face) ⭐ 1,210 | 🐛 2 | 🌐 C++ | 📅 2018-06-04; [pangyupo/mxnet\_center\_loss](https://github.com/pangyupo/mxnet_center_loss) ⭐ 190 | 🐛 6 | 🌐 Python | 📅 2016-12-14]
+* 【Center Face】【Center loss】Wen Y, Zhang K, Li Z, et al. [A discriminative feature learning approach for deep face recognition](http://ydwen.github.io/papers/WenECCV16.pdf)\[C]//European Conference on Computer Vision. Springer, Cham, 2016: 499-515.<br> \[code:[ydwen/caffe-face](https://github.com/ydwen/caffe-face) ⭐ 1,211 | 🐛 2 | 🌐 C++ | 📅 2018-06-04; [pangyupo/mxnet\_center\_loss](https://github.com/pangyupo/mxnet_center_loss) ⭐ 190 | 🐛 6 | 🌐 Python | 📅 2016-12-14]
 * 【L-Softmax loss】Liu W, Wen Y, Yu Z, et al. [Large-Margin Softmax Loss for Convolutional Neural Networks](https://arxiv.org/pdf/1612.02295.pdf)\[J]arXiv preprint arXiv:1612.02295..<br>\[code:[wy1iu/LargeMargin\_Softmax\_Loss](https://github.com/wy1iu/LargeMargin_Softmax_Loss) ⭐ 353 | 🐛 12 | 🌐 C++ | 📅 2018-08-27;[luoyetx/mx-lsoftmax](https://github.com/luoyetx/mx-lsoftmax) ⭐ 176 | 🐛 7 | 🌐 Python | 📅 2017-08-31]
 * 【Range loss】Xiao Zhang, Zhiyuan Fang, Yandong Wen, Zhifeng Li, Yu Qiao .[Range Loss for Deep Face Recognition with Long-tail](https://arxiv.org/pdf/1611.08976) .\[J] arXiv preprint arXiv:1611.08976.<br>\[code: [Charrin/RangeLoss-Caffe](https://github.com/Charrin/RangeLoss-Caffe) ⭐ 21 | 🐛 4 | 🌐 C++ | 📅 2017-08-09]
 * Masi I, Rawls S, Medioni G, et al. [Pose-aware face recognition in the wild](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Masi_Pose-Aware_Face_Recognition_CVPR_2016_paper.pdf)\[C]//Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 2016: 4838-4846.
@@ -839,9 +839,9 @@ also, some papers and links collected from:
 
 ### 2018
 
-* 【ArcFace】【Angular margin】Jiankang Deng, Jia Guo, Stefanos Zafeiriou .[ArcFace: Additive Angular Margin Loss for Deep Face Recognition](https://arxiv.org/pdf/1801.07698) .\[J] arXiv preprint arXiv:1801.07698.<br>\[code:[deepinsight/insightface](https://github.com/deepinsight/insightface) ⭐ 30,349 | 🐛 1,279 | 🌐 Python | 📅 2026-10-19]
+* 【ArcFace】【Angular margin】Jiankang Deng, Jia Guo, Stefanos Zafeiriou .[ArcFace: Additive Angular Margin Loss for Deep Face Recognition](https://arxiv.org/pdf/1801.07698) .\[J] arXiv preprint arXiv:1801.07698.<br>\[code:[deepinsight/insightface](https://github.com/deepinsight/insightface) ⭐ 30,528 | 🐛 1,282 | 🌐 Python | 📅 2027-01-01]
 * 【Angular margin】Wang F, Cheng J, Liu W, et al. [Additive margin softmax for face verification](https://arxiv.org/pdf/1801.05599.pdf).\[J] arXiv preprint arXiv:1801.05599.<br>\[code:[happynear/AMSoftmax](https://github.com/happynear/AMSoftmax) ⭐ 489 | 🐛 6 | 🌐 Matlab | 📅 2018-08-03]
-* 【MobileFaceNets】【Angular margin】Chen S, Liu Y, Gao X, et al. [MobileFaceNets: Efficient CNNs for Accurate Real-time Face Verification on Mobile Devices](https://arxiv.org/abs/1804.07573)\[J]. arXiv preprint arXiv:1804.07573, 2018.<br>\[code:[sirius-ai/MobileFaceNet\_TF](https://github.com/sirius-ai/MobileFaceNet_TF) ⭐ 480 | 🐛 28 | 🌐 Python | 📅 2023-07-12;    [github\_search](https://github.com/search?p=1\&q=MobileFaceNets\&type=Repositories)]
+* 【MobileFaceNets】【Angular margin】Chen S, Liu Y, Gao X, et al. [MobileFaceNets: Efficient CNNs for Accurate Real-time Face Verification on Mobile Devices](https://arxiv.org/abs/1804.07573)\[J]. arXiv preprint arXiv:1804.07573, 2018.<br>\[code:[sirius-ai/MobileFaceNet\_TF](https://github.com/sirius-ai/MobileFaceNet_TF) ⭐ 478 | 🐛 28 | 🌐 Python | 📅 2023-07-12;    [github\_search](https://github.com/search?p=1\&q=MobileFaceNets\&type=Repositories)]
 * 【CosFace】【Angular margin】【Tencent AI Lab】Hao Wang, Yitong Wang, Zheng Zhou, Xing Ji, Dihong Gong, Jingchao Zhou, Zhifeng Li, Wei Liu .[CosFace: Large Margin Cosine Loss for Deep Face Recognition](https://arxiv.org/pdf/1801.09414) .\[J] arXiv preprint arXiv:1801.09414.<br>\[code:[yule-li/CosFace](https://github.com/yule-li/CosFace) ⭐ 295 | 🐛 19 | 🌐 Python | 📅 2018-09-26;   [MuggleWang/CosFace\_pytorch](https://github.com/MuggleWang/CosFace_pytorch) ⭐ 259 | 🐛 9 | 🌐 Python | 📅 2020-09-12;   [YirongMao/softmax\_variants](https://github.com/YirongMao/softmax_variants) ⭐ 254 | 🐛 5 | 🌐 Python | 📅 2018-07-03;   [jimeffry/face-detect-recognize](https://github.com/jimeffry/face-detect-recognize);   [thiago1080/CosFace](https://github.com/thiago1080/CosFace) ⭐ 0 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2021-05-25;   [zhangzhemin/CosFace-easyunderstand](https://github.com/zhangzhemin/CosFace)]
 * 【others】Han C, Shan S, Kan M, et al. [Face recognition with contrastive convolution](http://openaccess.thecvf.com/content_ECCV_2018/papers/Chunrui_Han_Face_Recognition_with_ECCV_2018_paper.pdf)\[C]//European Conference on Computer Vision. Springer, Cham, 2018: 120-135.
 * Mahmood Sharif, Sruti Bhagavatula, Lujo Bauer, Michael K. Reiter .[Adversarial Generative Nets: Neural Network Attacks on State-of-the-Art  Face Recognition](https://arxiv.org/pdf/1801.00349) .\[J] arXiv preprint arXiv:1801.00349.
@@ -1046,7 +1046,7 @@ also, some papers and links collected from:
 ### 2020
 
 * Xiang An, Xuhan Zhu, Yang Xiao, Lan Wu, Ming Zhang, Yuan Gao, Bin Qin, Debing Zhang, Ying Fu.[Partial FC: Training 10 Million Identities on a Single Machine
-  ](https://arxiv.org/abs/2010.05222)\[J]. arXiv preprint arXiv:2010.05222.<br>\[code:[deepinsight/insightface/recognition/partial\_fc](https://github.com/deepinsight/insightface/tree/master/recognition/partial_fc) ⭐ 30,349 | 🐛 1,279 | 🌐 Python | 📅 2026-10-19; ]
+  ](https://arxiv.org/abs/2010.05222)\[J]. arXiv preprint arXiv:2010.05222.<br>\[code:[deepinsight/insightface/recognition/partial\_fc](https://github.com/deepinsight/insightface/tree/master/recognition/partial_fc) ⭐ 30,528 | 🐛 1,282 | 🌐 Python | 📅 2027-01-01; ]
 * Ali Dabouei, Fariborz Taherkhani, Sobhan Soleymani, Jeremy Dawson, Nasser M. Nasrabadi .[Boosting Deep Face Recognition via Disentangling Appearance and Geometry](https://arxiv.org/pdf/2001.04559) .\[J] arXiv preprint arXiv:2001.04559
 * Vansh Narula, Zhangyang (Atlas)Wang, Theodora Chaspari .[An adversarial learning framework for preserving users' anonymity in face-based emotion recognition](https://arxiv.org/pdf/2001.06103) .\[J] arXiv preprint arXiv:2001.06103
 * Ning Yuan, Xiao-Jun Wu, He-Feng Yin .[Face Verification via learning the kernel matrix](https://arxiv.org/pdf/2001.07323) .\[J] arXiv preprint arXiv:2001.07323
@@ -1646,7 +1646,7 @@ also, some papers and links collected from:
 
 ### 2017
 
-* 【VRN】Aaron S. Jackson, Adrian Bulat, Vasileios Argyriou, Georgios Tzimiropoulos .[Large Pose 3D Face Reconstruction from a Single Image via Direct  Volumetric CNN Regression](https://arxiv.org/pdf/1703.07834) .\[J] arXiv preprint arXiv:1703.07834.<br>\[code: [AaronJackson/vrn](https://github.com/AaronJackson/vrn) ⭐ 4,522 | 🐛 7 | 🌐 MATLAB | 📅 2022-07-26]
+* 【VRN】Aaron S. Jackson, Adrian Bulat, Vasileios Argyriou, Georgios Tzimiropoulos .[Large Pose 3D Face Reconstruction from a Single Image via Direct  Volumetric CNN Regression](https://arxiv.org/pdf/1703.07834) .\[J] arXiv preprint arXiv:1703.07834.<br>\[code: [AaronJackson/vrn](https://github.com/AaronJackson/vrn) ⭐ 4,517 | 🐛 7 | 🌐 MATLAB | 📅 2022-07-26]
 * 【3D Face Morphable Models "In-the-Wild"】Booth J, Antonakos E, Ploumpis S, et al. [3D face morphable models “in-the-wild”](http://openaccess.thecvf.com/content_cvpr_2017/papers/Booth_3D_Face_Morphable_CVPR_2017_paper.pdf)\[C]//Proceedings of the IEEE Conference on ComputerVision and Pattern Recognition. 2017.
 * Xi Peng, Xiang Yu, Kihyuk Sohn, Dimitris Metaxas, Manmohan Chandraker .[Reconstruction-Based Disentanglement for Pose-invariant Face Recognition](https://arxiv.org/pdf/1702.03041) .\[J] arXiv preprint arXiv:1702.03041.
 * Luo Jiang, Juyong Zhang, Bailin Deng, Hao Li, Ligang Liu .[3D Face Reconstruction with Geometry Details from a Single Image](https://arxiv.org/pdf/1702.05619) .\[J] arXiv preprint arXiv:1702.05619.
@@ -2779,7 +2779,7 @@ also, some papers and links collected from:
 
 ## Model Acceleration && Model Compression
 
-* Chen J, He T, Zhuo W, et al. [TVConv: Efficient Translation Variant Convolution for Layout-aware Visual Processing](https://arxiv.org/abs/2203.10489)\[J]. arXiv preprint arXiv:2203.10489, 2022.<br>\[code:[JierunChen/TVConv](https://github.com/JierunChen/TVConv) ⭐ 49 | 🐛 4 | 🌐 Python | 📅 2022-06-24]
+* Chen J, He T, Zhuo W, et al. [TVConv: Efficient Translation Variant Convolution for Layout-aware Visual Processing](https://arxiv.org/abs/2203.10489)\[J]. arXiv preprint arXiv:2203.10489, 2022.<br>\[code:[JierunChen/TVConv](https://github.com/JierunChen/TVConv) ⭐ 48 | 🐛 4 | 🌐 Python | 📅 2022-06-24]
 * Weidong Shi, Guanghui Ren, Yunpeng Chen, Shuicheng Yan .[ProxylessKD: Direct Knowledge Distillation with Inherited Classifier for Face Recognition](https://arxiv.org/pdf/2011.00265) \[J]. arXiv preprint arXiv:2011.00265.
 
 ## Others
@@ -2799,7 +2799,7 @@ also, some papers and links collected from:
 
 ## Piplines
 
-* [seetaface/SeetaFaceEngine](https://github.com/seetaface/SeetaFaceEngine) ⭐ 4,633 | 🐛 123 | 🌐 C++ | 📅 2020-04-04
+* [seetaface/SeetaFaceEngine](https://github.com/seetaface/SeetaFaceEngine) ⭐ 4,632 | 🐛 123 | 🌐 C++ | 📅 2020-04-04
 
 ***
 
@@ -2832,7 +2832,7 @@ also, some papers and links collected from:
 | **Trillion Pairs**🏅       | Train: **MS-Celeb-1M-v1c** &  **Asian-Celeb** Test: **ELFW\&DELFW**                                                                                                                                    | [Download](http://trillionpairs.deepglint.com/overview)                          | 2018         |
 | **FaceScrub**              | It comprises a total of **106,863** face images of male and female **530** celebrities, with about **200 images per person**.                                                                          | [Download](http://vintage.winklerbros.net/facescrub.html)                        | 2014         |
 | **Mut1ny**🏅               | head/face segmentation dataset contains over 17.3k labeled images                                                                                                                                      | [Download](http://www.mut1ny.com/face-headsegmentation-dataset)                  | 2018         |
-| **IMDB-Face**              | The dataset contains about 1.7 million faces, 59k identities, which is manually cleaned from 2.0 million raw images.                                                                                   | [Download](https://github.com/fwang91/IMDb-Face) ⭐ 439 \| 🐛 15 \| 📅 2018-09-09 | 2018         |
+| **IMDB-Face**              | The dataset contains about 1.7 million faces, 59k identities, which is manually cleaned from 2.0 million raw images.                                                                                   | [Download](https://github.com/fwang91/IMDb-Face) ⭐ 440 \| 🐛 15 \| 📅 2018-09-09 | 2018         |
 
 #### video face recognition
 
@@ -2909,4 +2909,4 @@ also, some papers and links collected from:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
